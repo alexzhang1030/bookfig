@@ -13,8 +13,8 @@
   "dependencies": {
     "bookfig": "workspace:*",
     "katex": "catalog:",
-    "nuxt": "^4.6.2",
-    "vue": "^3.5.44",
+    "nuxt": "^4.7.1",
+    "vue": "^3.5.47",
     "vue-router": "^5.4.0"
   },
   "devDependencies": {
